@@ -421,6 +421,7 @@ module.exports = {
   verifyToken,
   extractToken,
   authenticateToken,
+  protect: authenticateToken, // Alias for authenticateToken - commonly used name
   optionalAuth,
   requireRole,
   requireEmailVerification,
