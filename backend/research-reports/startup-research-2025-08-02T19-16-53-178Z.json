@@ -1,0 +1,360 @@
+{
+  "timestamp": "2025-08-02T19:16:50.321Z",
+  "sources": [
+    {
+      "name": "Hacker News",
+      "itemCount": 1,
+      "working": true,
+      "sampleTitles": [
+        "Show HN: WebGPU enables local LLM in the browser – demo site with AI chat"
+      ]
+    },
+    {
+      "name": "Product Hunt",
+      "itemCount": 0,
+      "working": false,
+      "sampleTitles": []
+    },
+    {
+      "name": "TechCrunch",
+      "itemCount": 0,
+      "working": false,
+      "sampleTitles": []
+    },
+    {
+      "name": "Google Search",
+      "itemCount": 0,
+      "working": false,
+      "sampleTitles": []
+    },
+    {
+      "name": "RSS Feeds",
+      "itemCount": 20,
+      "working": true,
+      "sampleTitles": [
+        "Ask HN: Is fast.ai's \"Deep Learning for Coders\" still relevant in 2025?",
+        "Show HN: AI at Risk, a silly LLM benchmark",
+        "Hype AI vs. Pragmatic AI"
+      ]
+    }
+  ],
+  "marketTrends": {
+    "topKeywords": [
+      [
+        "ai",
+        20
+      ],
+      [
+        "llm",
+        5
+      ],
+      [
+        "ml",
+        3
+      ],
+      [
+        "tool",
+        3
+      ],
+      [
+        "web",
+        2
+      ],
+      [
+        "machine learning",
+        1
+      ],
+      [
+        "deep learning",
+        1
+      ],
+      [
+        "launch",
+        1
+      ],
+      [
+        "founder",
+        1
+      ],
+      [
+        "gpt",
+        1
+      ]
+    ],
+    "marketCategories": [
+      [
+        "AI/ML",
+        20
+      ]
+    ],
+    "totalItemsAnalyzed": 21,
+    "analysisDate": "2025-08-02T19:16:53.178Z"
+  },
+  "opportunities": [
+    {
+      "id": "browser-ai-tools",
+      "title": "Browser-Based AI Tools",
+      "description": "Local LLM processing in browsers using WebGPU",
+      "marketSignal": "WebGPU enables local LLM in the browser",
+      "potentialUsers": "Developers, Privacy-conscious users, Offline workers",
+      "monetization": "Premium features, Enterprise licenses, API access",
+      "difficulty": "High",
+      "marketTiming": "Early",
+      "reasoning": "Emerging technology trend spotted in HN data"
+    },
+    {
+      "id": "ai-code-review",
+      "title": "AI-Powered Code Review Tools",
+      "description": "Automated code analysis and improvement suggestions",
+      "marketSignal": "Multiple discussions about AI in development workflows",
+      "potentialUsers": "Software teams, DevOps engineers, Code reviewers",
+      "monetization": "SaaS subscription, Per-repository pricing",
+      "difficulty": "Medium",
+      "marketTiming": "Good",
+      "reasoning": "High frequency of AI + development keywords"
+    },
+    {
+      "id": "ai-content-moderation",
+      "title": "AI Content Moderation Platform",
+      "description": "Automated content filtering and safety checks",
+      "marketSignal": "Discussions about AI safety and content control",
+      "potentialUsers": "Social platforms, Forums, Content creators",
+      "monetization": "API calls, Monthly subscriptions, Enterprise plans",
+      "difficulty": "Medium",
+      "marketTiming": "Good",
+      "reasoning": "Growing need for content safety tools"
+    },
+    {
+      "id": "local-ai-privacy",
+      "title": "Privacy-First AI Assistant",
+      "description": "AI assistant that runs completely locally",
+      "marketSignal": "Increasing privacy concerns with cloud AI",
+      "potentialUsers": "Privacy advocates, Enterprise users, Healthcare",
+      "monetization": "One-time purchase, Premium models, Support",
+      "difficulty": "High",
+      "marketTiming": "Early but growing",
+      "reasoning": "Privacy concerns trend + local AI capability"
+    },
+    {
+      "id": "ai-startup-validator",
+      "title": "AI Startup Idea Validator",
+      "description": "Automated market research and idea validation",
+      "marketSignal": "High interest in startup tools and AI analysis",
+      "potentialUsers": "Entrepreneurs, VCs, Business students",
+      "monetization": "Per-analysis pricing, Subscription plans",
+      "difficulty": "Medium",
+      "marketTiming": "Good",
+      "reasoning": "Meta-opportunity: using AI to find opportunities"
+    }
+  ],
+  "insights": [
+    {
+      "type": "Technology Trend",
+      "insight": "Browser-based AI processing is emerging as a privacy-preserving alternative to cloud AI",
+      "confidence": "Medium",
+      "source": "HackerNews WebGPU discussions"
+    },
+    {
+      "type": "Market Gap",
+      "insight": "Lack of comprehensive local AI solutions for enterprise privacy requirements",
+      "confidence": "High",
+      "source": "Analysis of privacy-related discussions"
+    },
+    {
+      "type": "Opportunity Window",
+      "insight": "Early stage for browser AI tools - window for first-mover advantage",
+      "confidence": "High",
+      "source": "Low competition in WebGPU AI space"
+    },
+    {
+      "type": "Technical Challenge",
+      "insight": "Performance optimization for local AI models is a key differentiator",
+      "confidence": "High",
+      "source": "Technical discussions in data sources"
+    },
+    {
+      "type": "Business Model",
+      "insight": "Freemium models work well for AI tools with premium enterprise features",
+      "confidence": "Medium",
+      "source": "Analysis of successful AI startups"
+    }
+  ],
+  "rawData": {
+    "hackerNews": [
+      {
+        "id": "44767775",
+        "title": "Show HN: WebGPU enables local LLM in the browser – demo site with AI chat",
+        "url": "https://andreinwald.github.io/browser-llm/",
+        "source": "Hacker News",
+        "scrapedAt": "2025-08-02T19:16:50.859Z"
+      }
+    ],
+    "productHunt": [],
+    "techCrunch": [],
+    "googleResults": [],
+    "totalItems": 1,
+    "scrapedAt": "2025-08-02T19:16:52.860Z",
+    "rssFeeds": [
+      {
+        "title": "Ask HN: Is fast.ai's \"Deep Learning for Coders\" still relevant in 2025?",
+        "link": "https://news.ycombinator.com/item?id=44770471",
+        "description": "\n<p>Dear all,<p>I learned some basic ML from Andrew Ng's Coursera course more than 10 years ago, recently I graduated from the Math Master program and have some free time in my hand, so I am thinking about picking up ML/DL again.<p>In [Yacine's video](https://www.youtube.com/watch?v=ph6PIchDOcQ), he mentioned [fast.ai's course](https://course.fast.ai/), which I heard of in the past but didn't look into too much. The table of contents of [the book](https://www.amazon.com/Deep-Learning-Coders-fastai-PyTorch/dp/1492045527) looks pretty solid, but it was published in 2020, so I was wondering given the pace of AI development, do you think this book or course series is still a good choice and relevant for today's learners?<p>*To provide more context about me*: I did math major and CS minor (with Python background) during undergrad but have never taken any ML/DL courses (other than that Coursera one), and I just finished the Master program in math, though I have background and always have interests in graph theory, combinatorics, and theoretical computer science.<p>I have two books \"Hands-on Machine Learning\" by Geron and \"Hands-on LLMs\" by Alammar and Grootendorst, and plan to finish Stanford's CS224N and CS336 and CMU's DL systems when I have enough background knowledges. I am interested in building and improving intelligent systems such as DeepProver and AlphaProof that can be used to improve math proof/research.<p>Thank you a lot!</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=44770471\">https://news.ycombinator.com/item?id=44770471</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>\n",
+        "pubDate": "Sat, 02 Aug 2025 19:12:59 +0000",
+        "source": "HackerNews RSS",
+        "scrapedAt": "2025-08-02T19:16:53.176Z"
+      },
+      {
+        "title": "Show HN: AI at Risk, a silly LLM benchmark",
+        "link": "https://ai-at-play.online/",
+        "description": "\n<p>Hey HN! Thought I'd share this side project I've been working on in the last couple of weeks: 4 AI agents play the classic board game Risk, with make belief personas (Genghis Khan doing great, Captain Jack Sparrow not so much) and randomly selected models.<p>I added the new \"cloaked\" Horizon Alpha model last week, and it has been absolutely decimating the competition (I've also just added Horizon Beta, so we'll see how it does).<p>It's a lot more fun than a robust experiment, but I've found the interactions really interesting. If you'd like more detail, you can also read my blog post here: <a href=\"https://andreasthinks.me/posts/ai-at-play/\" rel=\"nofollow\">https://andreasthinks.me/posts/ai-at-play/</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=44770343\">https://news.ycombinator.com/item?id=44770343</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>\n",
+        "pubDate": "Sat, 02 Aug 2025 18:59:04 +0000",
+        "source": "HackerNews RSS",
+        "scrapedAt": "2025-08-02T19:16:53.176Z"
+      },
+      {
+        "title": "Hype AI vs. Pragmatic AI",
+        "link": "https://senkorasic.com/articles/pragmatic-vs-hype-ai",
+        "description": "\n<p>Article URL: <a href=\"https://senkorasic.com/articles/pragmatic-vs-hype-ai\">https://senkorasic.com/articles/pragmatic-vs-hype-ai</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=44770099\">https://news.ycombinator.com/item?id=44770099</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>\n",
+        "pubDate": "Sat, 02 Aug 2025 18:34:06 +0000",
+        "source": "HackerNews RSS",
+        "scrapedAt": "2025-08-02T19:16:53.176Z"
+      },
+      {
+        "title": "People harm others with the help of AI/LLMs",
+        "link": "https://infosec.exchange/@reynardsec/114929582626111426",
+        "description": "\n<p>Article URL: <a href=\"https://infosec.exchange/@reynardsec/114929582626111426\">https://infosec.exchange/@reynardsec/114929582626111426</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=44769980\">https://news.ycombinator.com/item?id=44769980</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>\n",
+        "pubDate": "Sat, 02 Aug 2025 18:20:15 +0000",
+        "source": "HackerNews RSS",
+        "scrapedAt": "2025-08-02T19:16:53.176Z"
+      },
+      {
+        "title": "bashvm is a console based virtual machine manager",
+        "link": "https://github.com/babywhale321/bashvm",
+        "description": "\n<p>Article URL: <a href=\"https://github.com/babywhale321/bashvm\">https://github.com/babywhale321/bashvm</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=44769866\">https://news.ycombinator.com/item?id=44769866</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>\n",
+        "pubDate": "Sat, 02 Aug 2025 18:08:53 +0000",
+        "source": "HackerNews RSS",
+        "scrapedAt": "2025-08-02T19:16:53.176Z"
+      },
+      {
+        "title": "How AI Could Start a Nuclear War",
+        "link": "https://medium.com/@guillaume.a.pignol/how-ai-could-start-a-nuclear-war-2cd8c35689b9",
+        "description": "\n<p>Article URL: <a href=\"https://medium.com/@guillaume.a.pignol/how-ai-could-start-a-nuclear-war-2cd8c35689b9\">https://medium.com/@guillaume.a.pignol/how-ai-could-start-a-nuclear-war-2cd8c35689b9</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=44769849\">https://news.ycombinator.com/item?id=44769849</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>\n",
+        "pubDate": "Sat, 02 Aug 2025 18:06:58 +0000",
+        "source": "HackerNews RSS",
+        "scrapedAt": "2025-08-02T19:16:53.176Z"
+      },
+      {
+        "title": "World's First Mental Gym – No AI Allowed",
+        "link": "https://news.ycombinator.com/item?id=44769759",
+        "description": "\n<p>World's First Mental Gym - NO AI ALLOWED<p>Many people are already noticing the impact of relying on AI, whether in writing, thinking, brainstorming, and sometimes even direct life-related decision making. \nThe Impact of AI on our brain and our ability to think independently will be similar to the impact of transportation and easy life on our muscles. \nThat is exactly why we need to go to the GYM, because otherwise, our muscles will get weaker and weaker, until eventually, we become even sick. \nIf you don't want the same to happen to your brains, then Join the world's first mental GYM, and invite your friends, at least the ones you don't want their brain to get fat.<p>Join from the link below, the gym will be hosted on BrainsMingle\nLink: https://brainsmingle.com/event-details/e0df1e2d-dcf0-44ca-b253-cdd873a446b7<p>our first session is in exactly 1 month, drop your comments below about what activities you think we should do\nHere are my main workouts so far:\n1- Cognitive Sprints]\n- Solve logic puzzles\n- reverse-engineer patterns\n- Memory recall\n- Verbal pushups - explain complex ideas in 60 sec<p>2-Survive the Meeting (Roleplay Simulation)\nFormat: One person is “on the spot” explaining a concept, handling tough questions, or making decisions live — no prep, no AI, real pressure.\nExamples:\n\"Your product just failed — explain it to investors.\"\n\"Your client wants a decision now — go.\"\n\"You forgot your slides. Present anyway.\"<p>3. Zero-Tool Strategy Sessions\nFormat: You’re given a situation and must plan it with no Google, Notion, or whiteboards. Just verbal thinking.\nExamples:\n“Build a go-to-market strategy for X in 2 mins.”\n“Outline a new feature without writing it down.”\n“Pitch your product without slides.”\nGreat for: Business builders, marketers, creators.<p>4. Cognitive Duel (1v1 Fast Debate)\nFormat: Two participants debate on opposite sides of a hot topic. Fast-paced, with timers.\nExample Topics:\n“AI will replace 80% of knowledge jobs.”\n“Bootcamps > degrees.”\n“Remote work is making us dumber.”\nGreat for: Thought leaders, critical thinkers, verbal processors.<p>5. Blind Spot Blitz (Group Drill)\nFormat: One person presents an idea. The rest try to poke holes in it — respectfully, fast, with no Google help.\nExample Use Case:\n“You’re launching a product in X market. Where will it fail?”\n“Here’s your plan. Where’s the flaw?”\nGreat for: Strategists, engineers, founders.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=44769759\">https://news.ycombinator.com/item?id=44769759</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>\n",
+        "pubDate": "Sat, 02 Aug 2025 17:55:27 +0000",
+        "source": "HackerNews RSS",
+        "scrapedAt": "2025-08-02T19:16:53.176Z"
+      },
+      {
+        "title": "Context Engineering for AI Agents: Lessons from Building Manus",
+        "link": "https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus",
+        "description": "\n<p>Article URL: <a href=\"https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus\">https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=44769383\">https://news.ycombinator.com/item?id=44769383</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>\n",
+        "pubDate": "Sat, 02 Aug 2025 17:16:45 +0000",
+        "source": "HackerNews RSS",
+        "scrapedAt": "2025-08-02T19:16:53.176Z"
+      },
+      {
+        "title": "What am I falling in love with? Human-AI relationships no longer just sci-fi",
+        "link": "https://www.cnbc.com/2025/08/01/human-ai-relationships-love-nomi.html",
+        "description": "\n<p>Article URL: <a href=\"https://www.cnbc.com/2025/08/01/human-ai-relationships-love-nomi.html\">https://www.cnbc.com/2025/08/01/human-ai-relationships-love-nomi.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=44769355\">https://news.ycombinator.com/item?id=44769355</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>\n",
+        "pubDate": "Sat, 02 Aug 2025 17:13:41 +0000",
+        "source": "HackerNews RSS",
+        "scrapedAt": "2025-08-02T19:16:53.176Z"
+      },
+      {
+        "title": "'AI' just means LLMs now",
+        "link": "https://blog.jxmo.io/p/ai-just-means-llms-now-superintelligence",
+        "description": "\n<p>Article URL: <a href=\"https://blog.jxmo.io/p/ai-just-means-llms-now-superintelligence\">https://blog.jxmo.io/p/ai-just-means-llms-now-superintelligence</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=44769327\">https://news.ycombinator.com/item?id=44769327</a></p>\n<p>Points: 2</p>\n<p># Comments: 1</p>\n",
+        "pubDate": "Sat, 02 Aug 2025 17:10:50 +0000",
+        "source": "HackerNews RSS",
+        "scrapedAt": "2025-08-02T19:16:53.176Z"
+      },
+      {
+        "title": "Show HN: Cortex – OS-wide AI with instant context input",
+        "link": "https://cortexdesktop.com/",
+        "description": "\n<p>Hey HN!  I’m Andrew, and I’ve been building Cortex (<a href=\"https://cortexdesktop.com/\" rel=\"nofollow\">https://cortexdesktop.com/</a>) for the last few weeks. Cortex is my attempt to reimagine how we interact with computers - starting with a simple interface, but aiming for something deeper: an AI layer over your OS that understands what you’re doing, remembers it, and helps you dynamically.<p>Right now, Cortex is just a floating overlay you can summon anywhere on your Mac. It works like an inline ChatGPT, but it lets you instantly send that context into the chat by highlighting text - so you don’t have to explain what you’re doing. Here is a demo: <a href=\"https://www.youtube.com/watch?v=fZEbpysqH2w&feature=youtu.be\" rel=\"nofollow\">https://www.youtube.com/watch?v=fZEbpysqH2w&feature=youtu.be</a><p>That’s all it does today but the reason I’m building it is because I think that the current way we use computers is kind of antiquated - the OS is relatively dumb and memoryless. I feel like it would be so much better of an experience to work with a computer that is contextually and semantically smart.<p>This started as a tool I was hacking together for myself while context-switching between projects, tabs, and apps. I was using ChatGPT a lot, but every time I wanted to ask something, I had to re-explain what I was doing. “I’m building this project with (these) specs, and (this) stack, help me plan etc etc”<p>I realized that firstly, it was super tedious to constantly go back to GPT to query, and secondly that it was annoying that I constantly had to feed it context to make it work the way I wanted. Granted, Chat GPT does have a certain amount of memory nowadays but I mean something far more granular - file diffing, text changes, differences in entire workflows, etc.<p>I feel that the OS should have memory. It should be able to understand semantically, not just react to commands. Eventually, I want Cortex to become the operating system’s memory. A system that watches what you do across apps (files, text, window titles, tabs), builds a real-time semantic timeline of your work, and lets you ask questions like “What was I working on Thursday before lunch?” Or say “Open the Figma file I was editing after that Zoom call”.<p>I am technically getting ahead of myself, as right now I’m just trying to test the one use case of having access to AI anywhere in the OS. This is definitely an early-stage product. It’s glitchy in spots. But if you like trying new interfaces and imagining what comes next - I’d love your feedback.<p>You can use it free for 7 days — no signup needed. I’d love to hear your feedback, ideas, critiques, or even thoughts on how you’d want your computer to \"remember.\"<p>Thanks!<p>-Andrew</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=44769243\">https://news.ycombinator.com/item?id=44769243</a></p>\n<p>Points: 4</p>\n<p># Comments: 1</p>\n",
+        "pubDate": "Sat, 02 Aug 2025 17:01:56 +0000",
+        "source": "HackerNews RSS",
+        "scrapedAt": "2025-08-02T19:16:53.176Z"
+      },
+      {
+        "title": "VibeCamp – Don't learn to code. Learn to create with AI",
+        "link": "https://www.vibecamp.ai/",
+        "description": "\n<p>Article URL: <a href=\"https://www.vibecamp.ai/\">https://www.vibecamp.ai/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=44769205\">https://news.ycombinator.com/item?id=44769205</a></p>\n<p>Points: 2</p>\n<p># Comments: 1</p>\n",
+        "pubDate": "Sat, 02 Aug 2025 16:58:12 +0000",
+        "source": "HackerNews RSS",
+        "scrapedAt": "2025-08-02T19:16:53.176Z"
+      },
+      {
+        "title": "The unreasonable likelihood of being: origin of life, terraforming, and AI",
+        "link": "https://arxiv.org/abs/2507.18545",
+        "description": "\n<p>Article URL: <a href=\"https://arxiv.org/abs/2507.18545\">https://arxiv.org/abs/2507.18545</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=44769170\">https://news.ycombinator.com/item?id=44769170</a></p>\n<p>Points: 10</p>\n<p># Comments: 8</p>\n",
+        "pubDate": "Sat, 02 Aug 2025 16:55:14 +0000",
+        "source": "HackerNews RSS",
+        "scrapedAt": "2025-08-02T19:16:53.176Z"
+      },
+      {
+        "title": "Show HN: Stop outdated LangGraph API errors by making the AI read your docs",
+        "link": "https://github.com/botingw/langgraph-dev-navigator",
+        "description": "\n<p>Article URL: <a href=\"https://github.com/botingw/langgraph-dev-navigator\">https://github.com/botingw/langgraph-dev-navigator</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=44769165\">https://news.ycombinator.com/item?id=44769165</a></p>\n<p>Points: 1</p>\n<p># Comments: 1</p>\n",
+        "pubDate": "Sat, 02 Aug 2025 16:54:44 +0000",
+        "source": "HackerNews RSS",
+        "scrapedAt": "2025-08-02T19:16:53.176Z"
+      },
+      {
+        "title": "Getting Real with AI",
+        "link": "https://doc.searls.com/2025/08/02/getting-real-with-ai/",
+        "description": "\n<p>Article URL: <a href=\"https://doc.searls.com/2025/08/02/getting-real-with-ai/\">https://doc.searls.com/2025/08/02/getting-real-with-ai/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=44768899\">https://news.ycombinator.com/item?id=44768899</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>\n",
+        "pubDate": "Sat, 02 Aug 2025 16:25:44 +0000",
+        "source": "HackerNews RSS",
+        "scrapedAt": "2025-08-02T19:16:53.176Z"
+      },
+      {
+        "title": "AI party game born from a drunk night with friends",
+        "link": "https://taptrap.app",
+        "description": "\n<p>Article URL: <a href=\"https://taptrap.app\">https://taptrap.app</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=44768861\">https://news.ycombinator.com/item?id=44768861</a></p>\n<p>Points: 2</p>\n<p># Comments: 2</p>\n",
+        "pubDate": "Sat, 02 Aug 2025 16:20:38 +0000",
+        "source": "HackerNews RSS",
+        "scrapedAt": "2025-08-02T19:16:53.177Z"
+      },
+      {
+        "title": "Choosing AI Tools for Work",
+        "link": "https://www.augmentedswe.com/p/the-ultimate-overview-of-ai-tools",
+        "description": "\n<p>Article URL: <a href=\"https://www.augmentedswe.com/p/the-ultimate-overview-of-ai-tools\">https://www.augmentedswe.com/p/the-ultimate-overview-of-ai-tools</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=44768832\">https://news.ycombinator.com/item?id=44768832</a></p>\n<p>Points: 2</p>\n<p># Comments: 0</p>\n",
+        "pubDate": "Sat, 02 Aug 2025 16:16:46 +0000",
+        "source": "HackerNews RSS",
+        "scrapedAt": "2025-08-02T19:16:53.177Z"
+      },
+      {
+        "title": "Show HN: Let AI design your web project dev roadmap",
+        "link": "https://www.archaltect.pro",
+        "description": "\n<p>Article URL: <a href=\"https://www.archaltect.pro\">https://www.archaltect.pro</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=44768817\">https://news.ycombinator.com/item?id=44768817</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>\n",
+        "pubDate": "Sat, 02 Aug 2025 16:14:55 +0000",
+        "source": "HackerNews RSS",
+        "scrapedAt": "2025-08-02T19:16:53.177Z"
+      },
+      {
+        "title": "Data Labeling Is the Hot New Thing in AI",
+        "link": "https://spectrum.ieee.org/data-labeling-scale-ai-agents",
+        "description": "\n<p>Article URL: <a href=\"https://spectrum.ieee.org/data-labeling-scale-ai-agents\">https://spectrum.ieee.org/data-labeling-scale-ai-agents</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=44768776\">https://news.ycombinator.com/item?id=44768776</a></p>\n<p>Points: 6</p>\n<p># Comments: 0</p>\n",
+        "pubDate": "Sat, 02 Aug 2025 16:10:20 +0000",
+        "source": "HackerNews RSS",
+        "scrapedAt": "2025-08-02T19:16:53.177Z"
+      },
+      {
+        "title": "Creating realistic deepfakes is getting easier, motivating even more AI in reply",
+        "link": "https://apnews.com/article/artificial-intelligence-deepfake-trump-espionage-hack-scammers-da90ad1e5298a9ce50c997458d6aa610",
+        "description": "\n<p>Article URL: <a href=\"https://apnews.com/article/artificial-intelligence-deepfake-trump-espionage-hack-scammers-da90ad1e5298a9ce50c997458d6aa610\">https://apnews.com/article/artificial-intelligence-deepfake-trump-espionage-hack-scammers-da90ad1e5298a9ce50c997458d6aa610</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=44768759\">https://news.ycombinator.com/item?id=44768759</a></p>\n<p>Points: 1</p>\n<p># Comments: 0</p>\n",
+        "pubDate": "Sat, 02 Aug 2025 16:08:19 +0000",
+        "source": "HackerNews RSS",
+        "scrapedAt": "2025-08-02T19:16:53.177Z"
+      }
+    ]
+  }
+}

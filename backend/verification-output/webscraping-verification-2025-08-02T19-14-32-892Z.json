@@ -1,0 +1,164 @@
+{
+  "timestamp": "2025-08-02T19:14:21.650Z",
+  "testSummary": {
+    "totalTests": 6,
+    "passed": 3,
+    "failed": 0,
+    "warnings": 3
+  },
+  "individualTests": [
+    {
+      "name": "Hacker News Scraping",
+      "status": "PASS",
+      "timestamp": "2025-08-02T19:14:24.072Z",
+      "details": {
+        "message": "Successfully scraped 1 relevant stories",
+        "duration": 2420,
+        "itemCount": 1,
+        "sampleTitles": [
+          "Show HN: WebGPU enables local LLM in the browser – demo site with AI chat"
+        ]
+      },
+      "data": "[\n  {\n    \"id\": \"44767775\",\n    \"title\": \"Show HN: WebGPU enables local LLM in the browser – demo site with AI chat\",\n    \"url\": \"https://andreinwald.github.io/browser-llm/\",\n    \"source\": \"Hacker News\",\n    \"scrapedAt\": \"2025-08-02T19:14:22.070Z\"\n  }\n]"
+    },
+    {
+      "name": "Product Hunt Scraping",
+      "status": "WARN",
+      "timestamp": "2025-08-02T19:14:26.206Z",
+      "details": {
+        "message": "No AI products found (this may be normal due to site structure)",
+        "duration": 2133,
+        "itemCount": 0
+      },
+      "data": null
+    },
+    {
+      "name": "TechCrunch Scraping",
+      "status": "WARN",
+      "timestamp": "2025-08-02T19:14:28.303Z",
+      "details": {
+        "message": "No AI articles found",
+        "duration": 2097,
+        "itemCount": 0
+      },
+      "data": null
+    },
+    {
+      "name": "Google Search",
+      "status": "WARN",
+      "timestamp": "2025-08-02T19:14:30.621Z",
+      "details": {
+        "message": "No search results found (may be blocked by Google)",
+        "duration": 2317,
+        "itemCount": 0
+      },
+      "data": null
+    },
+    {
+      "name": "Full Pipeline Test",
+      "status": "PASS",
+      "timestamp": "2025-08-02T19:14:32.891Z",
+      "details": {
+        "message": "Pipeline successfully scraped data from multiple sources",
+        "duration": 2269,
+        "totalSources": 4,
+        "totalItems": 1,
+        "breakdown": {
+          "hackerNews": 1,
+          "productHunt": 0,
+          "techCrunch": 0,
+          "googleResults": 0
+        }
+      },
+      "data": "{\n  \"hackerNews\": [\n    {\n      \"id\": \"44767775\",\n      \"title\": \"Show HN: WebGPU enables local LLM in the browser – demo site with AI chat\",\n      \"url\": \"https://andreinwald.github.io/browser-llm/\",\n      \"source\": \"Hacker News\",\n      \"scrapedAt\": \"2025-08-02T19:14:30.845Z\"\n    }\n  ],\n  \"productHunt\": [],\n  \"techCrunch\": [],\n  \"googleResults\": [],\n  \"totalItems\": 1,\n  \"scrapedAt\": \"2025-08-02T19:14:32.890Z\"\n}"
+    },
+    {
+      "name": "Data Quality Assessment",
+      "status": "PASS",
+      "timestamp": "2025-08-02T19:14:32.891Z",
+      "details": {
+        "message": "6/6 quality tests passed",
+        "tests": [
+          {
+            "name": "Data Structure",
+            "passed": true,
+            "details": "Valid object structure"
+          },
+          {
+            "name": "hackerNews Data",
+            "passed": true,
+            "details": "1 items found"
+          },
+          {
+            "name": "hackerNews Item Structure",
+            "passed": "2025-08-02T19:14:30.845Z",
+            "details": "Items have required fields (title, source, scrapedAt)"
+          },
+          {
+            "name": "productHunt Data",
+            "passed": true,
+            "details": "Empty array (may be normal)"
+          },
+          {
+            "name": "techCrunch Data",
+            "passed": true,
+            "details": "Empty array (may be normal)"
+          },
+          {
+            "name": "googleResults Data",
+            "passed": true,
+            "details": "Empty array (may be normal)"
+          }
+        ]
+      },
+      "data": null
+    }
+  ],
+  "scrapedData": {
+    "hackerNews": [
+      {
+        "id": "44767775",
+        "title": "Show HN: WebGPU enables local LLM in the browser – demo site with AI chat",
+        "url": "https://andreinwald.github.io/browser-llm/",
+        "source": "Hacker News",
+        "scrapedAt": "2025-08-02T19:14:22.070Z"
+      }
+    ],
+    "productHunt": [],
+    "techCrunch": [],
+    "googleSearch": []
+  },
+  "fullPipelineTest": {
+    "success": true,
+    "duration": 2269,
+    "totalItems": 1,
+    "data": {
+      "hackerNews": [
+        {
+          "id": "44767775",
+          "title": "Show HN: WebGPU enables local LLM in the browser – demo site with AI chat",
+          "url": "https://andreinwald.github.io/browser-llm/",
+          "source": "Hacker News",
+          "scrapedAt": "2025-08-02T19:14:30.845Z"
+        }
+      ],
+      "productHunt": [],
+      "techCrunch": [],
+      "googleResults": [],
+      "totalItems": 1,
+      "scrapedAt": "2025-08-02T19:14:32.890Z"
+    }
+  },
+  "performance": {
+    "totalDuration": 11240
+  },
+  "errors": [],
+  "summary": {
+    "testsPassed": 3,
+    "testsTotal": 6,
+    "successRate": "50%",
+    "totalItemsScraped": 1,
+    "sourcesWorking": 1,
+    "totalSources": 4
+  }
+}

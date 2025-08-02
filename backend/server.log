@@ -1,0 +1,18 @@
+[dotenv@17.2.1] injecting env (16) from .env -- tip: 📡 auto-backup env with Radar: https://dotenvx.com/radar
+/Users/sam/Coding_Projects/researchtool/backend/node_modules/express/lib/router/route.js:216
+        throw new Error(msg);
+        ^
+
+Error: Route.post() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as post] (/Users/sam/Coding_Projects/researchtool/backend/node_modules/express/lib/router/route.js:216:15)
+    at proto.<computed> [as post] (/Users/sam/Coding_Projects/researchtool/backend/node_modules/express/lib/router/index.js:521:19)
+    at Object.<anonymous> (/Users/sam/Coding_Projects/researchtool/backend/routes/payments.js:72:8)
+    at Module._compile (node:internal/modules/cjs/loader:1738:14)
+    at Object..js (node:internal/modules/cjs/loader:1871:10)
+    at Module.load (node:internal/modules/cjs/loader:1470:32)
+    at Module._load (node:internal/modules/cjs/loader:1290:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:238:24)
+    at Module.require (node:internal/modules/cjs/loader:1493:12)
+
+Node.js v24.5.0
